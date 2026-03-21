@@ -4,9 +4,6 @@ var speed: int
 
 var dir: Vector2
 
-func _ready():
-	randomize() # Call once at the start of your game
-	dir = randomDir()
 
 
 func randomDir() -> Vector2:
