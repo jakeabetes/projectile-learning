@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://d4jokqmyj33cf"]
+
+[ext_resource type="Script" uid="uid://cdnlck5dvtl31" path="res://character_body_2d.gd" id="1_80nbo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mwb40"]
+
+[node name="World" type="Node2D" unique_id=24014635]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=705286453]
+position = Vector2(-59, -70)
+color = Color(0.29273742, 0.7196206, 0.64303315, 1)
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="Polygon2D2" type="Polygon2D" parent="." unique_id=2142313836]
+position = Vector2(71, -52)
+color = Color(0.29273742, 0.7196206, 0.64303315, 1)
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="Polygon2D3" type="Polygon2D" parent="." unique_id=1463149506]
+position = Vector2(-82, 37)
+color = Color(0.29273742, 0.7196206, 0.64303315, 1)
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="Polygon2D4" type="Polygon2D" parent="." unique_id=2134906362]
+position = Vector2(78, 45)
+color = Color(0.29273742, 0.7196206, 0.64303315, 1)
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="Polygon2D5" type="Polygon2D" parent="." unique_id=853727327]
+position = Vector2(99, -6)
+color = Color(0.29273742, 0.7196206, 0.64303315, 1)
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=237103577]
+script = ExtResource("1_80nbo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1970964938]
+shape = SubResource("RectangleShape2D_mwb40")
+
+[node name="Polygon2D" type="Polygon2D" parent="Player" unique_id=755506711]
+color = Color(0.6935346, 0.5342515, 0.98074, 1)
+polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1668165553]
