@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d4jokqmyj33cf"]
 
 [ext_resource type="Script" uid="uid://cdnlck5dvtl31" path="res://character_body_2d.gd" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://b44bl8b5kgg88" path="res://projectile_manager.gd" id="2_e2o6t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mwb40"]
 
@@ -42,3 +43,6 @@ color = Color(0.6935346, 0.5342515, 0.98074, 1)
 polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1668165553]
+
+[node name="Projectile_Manager" type="Node" parent="." unique_id=43138853]
+script = ExtResource("2_e2o6t")
