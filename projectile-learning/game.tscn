@@ -13,7 +13,7 @@ polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
 
 [node name="Polygon2D2" type="Polygon2D" parent="." unique_id=2142313836]
 position = Vector2(71, -52)
-color = Color(0.29273742, 0.7196206, 0.64303315, 1)
+color = Color(0.81625384, 0.55684566, 0.58075356, 1)
 polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
 
 [node name="Polygon2D3" type="Polygon2D" parent="." unique_id=1463149506]
