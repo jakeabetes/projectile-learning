@@ -4,6 +4,9 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mwb40"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_80nbo"]
+size = Vector2(54, 192)
+
 [node name="World" type="Node2D" unique_id=24014635]
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=705286453]
@@ -32,6 +35,7 @@ color = Color(0.29273742, 0.7196206, 0.64303315, 1)
 polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=237103577]
+collision_mask = 6
 script = ExtResource("1_80nbo")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1970964938]
@@ -42,3 +46,15 @@ color = Color(0.6935346, 0.5342515, 0.98074, 1)
 polygon = PackedVector2Array(-10, -10, 10, -10, 10, 10, -10, 10)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1668165553]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1359112493]
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=441237074]
+position = Vector2(314, -8)
+shape = SubResource("RectangleShape2D_80nbo")
+
+[node name="Polygon2D" type="Polygon2D" parent="StaticBody2D" unique_id=1889840990]
+color = Color(0.93310404, 0.6326684, 0.4083674, 1)
+polygon = PackedVector2Array(284, -106, 341, -105, 341, 88, 285, 89)
