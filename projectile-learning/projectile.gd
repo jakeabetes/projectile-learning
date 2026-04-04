@@ -4,8 +4,6 @@ var speed: int
 
 var dir: Vector2
 
-
-
 func randomDir() -> Vector2:
 	# Get a random position within a rectangle defined by two points
 	var min_x = -1
