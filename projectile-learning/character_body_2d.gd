@@ -3,14 +3,22 @@ extends CharacterBody2D
 const PROJECTILE_SCENE = preload("res://projectile.tscn")
 
 @export var speed = 400
-@export var bullet_speed: int = 1000
+@export var bullet_speed: float = 1000
 
 func get_input():
 	var input_direction = Input.get_vector("left", "right", "up", "down")
 	velocity = input_direction * speed
 	if Input.is_action_just_pressed("fire"):
-		var dir = get_global_mouse_position() - global_position
-		shoot(dir.normalized())
+		Globals.new_projectile.emit(
+			ProjectileData.new(
+				PROJECTILE_SCENE,
+				(get_global_mouse_position() - global_position).normalized(), 
+				global_position, 
+				bullet_speed
+			)
+		)
+		#var dir = get_global_mouse_position() - global_position
+		#shoot(dir.normalized())
 
 func shoot(dir: Vector2):
 	var instantiated_projectile = PROJECTILE_SCENE.instantiate()
